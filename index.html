@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A special New Year 2027 surprise for Harikrishna Pujara.">
+  <title>Brotherhood Forever | Harikrishna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+    ♫ <span id="musicLabel">Play soft music</span>
+  </button>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow">✦ A SPECIAL NEW YEAR MESSAGE ✦</div>
+      <div class="gold-line"></div>
+      <h1>Some Bonds<br>Are Beyond <span>Blood.</span></h1>
+      <p class="hero-subtitle">Some people enter our lives as strangers and become family forever.</p>
+      <div class="hero-heart">✦</div>
+      <p class="dedication">THIS ONE IS ESPECIALLY FOR YOU</p>
+      <h2 class="recipient-name">Harikrishna Pujara</h2>
+      <p class="recipient-subtitle">My Brother From Another Mother ❤️</p>
+      <div id="countdown" class="countdown" aria-live="polite"></div>
+      <button class="gold-button" id="surpriseButton" type="button" onclick="startSurprise()">Open Your Surprise ✨</button>
+      <div class="scroll-note">A LITTLE SURPRISE AWAITS ↓</div>
+    </section>
+
+    <div class="surprise-overlay" id="surpriseOverlay" aria-hidden="true">
+      <div class="surprise-content">
+        <div class="surprise-stars">✦ ✨ ✦</div>
+        <p class="surprise-label">A MESSAGE FROM YOUR BROTHER</p>
+        <div class="envelope-wrap" aria-hidden="true"><div class="envelope"><div class="envelope-flap"></div><div class="envelope-heart">♥</div></div></div>
+        <h1 class="surprise-heading">Hey,<br><span>Harikrishna!</span></h1>
+        <div class="surprise-divider"></div>
+        <p class="surprise-message">Before we welcome another year, I just want you to know something...</p>
+        <h2 class="surprise-highlight">You're not just my friend.<br>You're my family. ❤️</h2>
+        <p class="surprise-bottom">And I'm genuinely grateful to have a brother like you in my life.</p>
+        <button class="gold-button" type="button" onclick="continueToStory()">There's More For You ❤️</button>
+      </div>
+    </div>
+
+    <section class="section reveal" id="story">
+      <div class="section-tag">01 / OUR BOND</div>
+      <h2>Not By Blood,<br><span>But By Heart.</span></h2>
+      <p class="section-text">We weren't born into the same family. We didn't grow up under the same roof. But somewhere along the journey of life, we found something special.</p>
+      <div class="quote-card">"Different mothers, different homes, but one brotherhood that life gifted me."</div>
+      <p class="section-text">And honestly, I wouldn't trade this bond for anything.</p>
+    </section>
+
+    <section class="section fun-section reveal">
+      <div class="section-tag">02 / THE CRAZY SIDE</div>
+      <h2>Our Friendship.<br><span>Our Madness.</span></h2>
+      <div class="fun-grid">
+        <article class="fun-card"><div class="fun-icon">😂</div><h3>Unlimited Bakchodi</h3><p>Serious conversations? Rare. Nonsense? Unlimited.</p></article>
+        <article class="fun-card"><div class="fun-icon">🤝</div><h3>Always Together</h3><p>Whatever happens, a brother has your back.</p></article>
+        <article class="fun-card"><div class="fun-icon">🔥</div><h3>Crazy Memories</h3><p>Some moments are impossible to explain to others.</p></article>
+        <article class="fun-card"><div class="fun-icon">❤️</div><h3>Real Brotherhood</h3><p>No conditions. No calculations. Just genuine care.</p></article>
+      </div>
+      <p class="small-note">P.S. We seriously need to create more memories this year!</p>
+    </section>
+
+    <section class="section promises-section reveal" id="promises">
+      <div class="section-tag">03 / FIVE PROMISES FOR 2027</div>
+      <h2>Whatever This Year Brings,<br><span>We're In This Together.</span></h2>
+      <p class="section-text">Tap each promise and let it shine. A little reminder of what brotherhood means.</p>
+      <div class="promise-list">
+        <button class="promise-card" type="button"><span>01</span><strong>I'll always have your back.</strong><em>Through good days and difficult ones.</em></button>
+        <button class="promise-card" type="button"><span>02</span><strong>We'll never run out of laughter.</strong><em>Even when life gets too serious.</em></button>
+        <button class="promise-card" type="button"><span>03</span><strong>I'll celebrate your wins.</strong><em>Your success will always make me happy.</em></button>
+        <button class="promise-card" type="button"><span>04</span><strong>Distance won't change our bond.</strong><em>Busy days will never mean forgotten days.</em></button>
+        <button class="promise-card" type="button"><span>05</span><strong>Brotherhood, no expiry date.</strong><em>Different roots. One family. Always.</em></button>
+      </div>
+    </section>
+
+    <section class="section letter-section reveal">
+      <div class="section-tag">04 / SOMETHING FROM MY HEART</div>
+      <div class="letter">
+        <div class="letter-top">A LETTER FOR MY BROTHER</div>
+        <h2>Dear Harikrishna,</h2>
+        <div class="letter-copy" id="letterCopy">
+          <p>Before this year ends, I just want to say something that I probably don't express often enough.</p>
+          <p>Thank you for being a part of my life. Thank you for the laughter, the conversations, the madness and all those little moments that make this friendship special.</p>
+          <p>Life will change. Responsibilities will grow. We might get busy with our own journeys. But I genuinely hope that no matter how much things change, our bond remains the same.</p>
+          <p>I wish you success, good health, peace, happiness and everything you've been working hard for.</p>
+          <p class="highlight-letter">And remember, you don't need to be related by blood to have a brother for life.</p>
+          <p>I'm grateful that life gave me you.</p>
+        </div>
+        <button class="text-button" id="letterButton" type="button">Read my letter ✨</button>
+        <div class="signature">Always your brother,<br><span>❤️ Your Brother From Another Mother</span></div>
+      </div>
+    </section>
+
+    <section class="lantern-section reveal" id="lantern">
+      <div class="section-tag">05 / A WISH FOR MY BROTHER</div>
+      <h2>Send Your Wishes <span>Into 2027</span></h2>
+      <p class="lantern-intro">A new year, a new journey, and a thousand wishes for someone who means a lot.</p>
+      <input id="brotherName" type="text" aria-label="Brother's name" maxlength="30" value="Harikrishna Pujara">
+      <div class="lantern-stage">
+        <div class="lantern" id="lanternObject">
+          <div class="lantern-glow"></div><div class="lantern-top"></div>
+          <div class="lantern-body"><span id="lanternName">HARIKRISHNA</span><small>MY BROTHER FOREVER</small></div>
+          <div class="lantern-bottom"></div>
+        </div>
+      </div>
+      <button class="gold-button" id="lanternButton" type="button" onclick="launchLantern()">Release Your Wishes ✨</button>
+      <div id="wishRockets" class="wish-rockets">
+        <p>✦ WISH 01 — Unlimited Happiness</p><p>✦ WISH 02 — Incredible Success</p>
+        <p>✦ WISH 03 — Good Health &amp; Peace</p><p>✦ WISH 04 — Brotherhood Forever</p>
+      </div>
+      <div id="lanternMessage">Different mothers.<br>One brotherhood.<br><span>Forever and Always. ❤️</span></div>
+    </section>
+
+    <section class="finale reveal" id="finale">
+      <div class="section-tag">06 / A NEW CHAPTER BEGINS</div>
+      <div class="year">2027</div>
+      <h2>New Year.<br><span>Same Brotherhood.</span></h2>
+      <p>May this year bring you opportunities, unforgettable adventures, endless smiles and every success you deserve.</p>
+      <button class="gold-button" id="celebrateButton" type="button" onclick="celebrate()">Make a New Year Wish 🎆</button>
+      <div id="wish-message" class="wish-message">Happy New Year, Brother! ❤️<br>Here's to forever!</div>
+      <div class="final-signoff">DIFFERENT ROOTS.<br>ONE BROTHERHOOD.<br>FOREVER.</div>
+    </section>
+  </main>
+  <footer>Made with ❤️ for a brother who isn't related by blood.<br>© 2027 | Brotherhood Forever</footer>
+  <script src="script.js"></script>
+</body>
+</html>
